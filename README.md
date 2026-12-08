@@ -3,7 +3,7 @@ Predicting how many days it takes the City of Chicago to fix a reported pothole,
 My role: Team lead and modeling lead. Built the linear regression baseline and the XGBoost model, presented the introduction and results, and demoed the interactive dashboard. 
 
 Data: 
-Source: Chicago Data Portal- 311 Service Requests
+Source: Chicago Data Portal- 311 Service Requests (https://catalog.data.gov/dataset/311-service-requests-pot-holes-reported-historical)
 Target: days from request creation to completion
 
 Methods: 
